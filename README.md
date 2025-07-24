@@ -51,7 +51,7 @@ To set up the project, you will need to install several libraries. Follow the st
 If you need any assistance or have any queries regarding this project, please contact:
 
 - **Manuel Martos**: mmartos@tradeheader.com
-- **David Carrascosa**: dcarrascosa@tradeheader.com
+- **Arnau Oller**: aoller@tradeheader.com
 
 ## Conclusion
 
