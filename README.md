@@ -1,3 +1,5 @@
+![badge-labs](https://user-images.githubusercontent.com/327285/230928932-7c75f8ed-e57b-41db-9fb7-a292a13a1e58.svg)
+
 # Legal Documents Retrieval and Analysis System
 
 ## Project Overview
@@ -46,13 +48,15 @@ To set up the project, you will need to install several libraries. Follow the st
 
 3. **test_builder.ipynb**: Execute this file if you want to build the `contractDetails` CDM object. It processes the data and creates the desired contract details structure.
 
-## Contact
+### Helpful DCO Resources
+- [Git Tools - Signing Your Work](https://git-scm.com/book/en/v2/Git-Tools-Signing-Your-Work)
+- [Signing commits
+](https://docs.github.com/en/github/authenticating-to-github/signing-commits)
 
-If you need any assistance or have any queries regarding this project, please contact:
+## License
 
-- **Manuel Martos**: mmartos@tradeheader.com
-- **Arnau Oller**: aoller@tradeheader.com
+Copyright {yyyy} {name of copyright owner}
 
-## Conclusion
+Distributed under the [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0).
 
-This project aims to streamline the storage, retrieval, and analysis of legal documents by leveraging advanced AI models and vectorized databases. By following the installation and usage instructions, you can set up and utilize this system efficiently for your legal document management needs.
+SPDX-License-Identifier: [Apache-2.0](https://spdx.org/licenses/Apache-2.0)
