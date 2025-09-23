@@ -55,7 +55,7 @@ To set up the project, you will need to install several libraries. Follow the st
 
 ## License
 
-Copyright {yyyy} {name of copyright owner}
+Copyright 2024 TradeHeader SL
 
 Distributed under the [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0).
 
